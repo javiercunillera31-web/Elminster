@@ -3,6 +3,15 @@ import tempfile
 import os
 import time
 from pathlib import Path
+import streamlit.components.v1 as components
+
+components.html(
+    """
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="elminster_icon.jpg">
+    """,
+    height=0,
+)
 
 from book_translator import (
     extract_pdf_text,
