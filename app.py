@@ -15,7 +15,7 @@ from book_translator import (
 
 st.set_page_config(
     page_title="Elminster",
-    page_icon="elminster_icon.jpg,
+    page_icon="elminster_icon.jpg",
     layout="wide",
     initial_sidebar_state="expanded"
 )
